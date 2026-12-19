@@ -1,18 +1,80 @@
 <!doctype html>
 <html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#10243a"><meta name="description" content="Analisi grammaticale, logica e del periodo. Lezione sui verbi con tabelle ed esercizi sugli otto tempi dell’indicativo.">
-<title>Grammatica · Secondo anno — gbprof e Libera</title><style>
-:root{--ink:#f8ead4;--gold:#e3bc79}*{box-sizing:border-box}body{margin:0;min-height:100vh;color:var(--ink);background:#10243a;font:1rem/1.6 Georgia,serif}body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 10% 20%,#ab6c3933,transparent 35%),radial-gradient(circle at 90% 80%,#31628544,transparent 40%)}
-a{color:inherit}a:focus-visible{outline:3px solid #e3bc79;outline-offset:5px}.skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:white;color:#111;padding:.8rem}.wrap{position:relative;max-width:1160px;margin:auto;padding:clamp(1.5rem,5vw,4rem)}.back{display:inline-block;min-height:44px;text-decoration:none;color:var(--gold)}.eyebrow{font:700 .76rem system-ui,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}h1{font-size:clamp(3.4rem,10vw,8rem);font-weight:400;letter-spacing:-.06em;line-height:.95;margin:.7rem 0 1.5rem}.intro{max-width:55ch;font-size:1.25rem;margin-bottom:3rem}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}.card{position:relative;display:flex;flex-direction:column;min-height:440px;border:1px solid #c59b62;border-radius:.9rem;padding:1.5rem;text-decoration:none;overflow:hidden;box-shadow:0 20px 60px #0004}.card:before{content:attr(data-mark);position:absolute;right:0;top:-.2em;opacity:.1;font-size:clamp(8rem,20vw,19rem);line-height:1}.card.gram{background:linear-gradient(145deg,#783b32,#3f2931 65%,#1a2535)}.card.logic{background:linear-gradient(145deg,#245469,#18384e 65%,#15243b)}.card.period{background:linear-gradient(145deg,#53614a,#2d493f 65%,#152b34)}.card .n{font:700 .8rem system-ui,sans-serif;letter-spacing:.18em;color:#edc48a}.card h2{font-size:clamp(2rem,3vw,2.6rem);font-weight:400;line-height:1;margin:3rem 0 .8rem;max-width:none}.card p{max-width:30ch;font-size:1.15rem}.go{display:block;margin-top:auto;padding-top:1.5rem;font-weight:700}.card:hover{border-color:white;transform:translateY(-3px)}footer{padding-top:2rem;color:#dcc9aa;font-size:.9rem}@media(max-width:900px){.grid{grid-template-columns:1fr}.card{min-height:320px}}@media(prefers-reduced-motion:reduce){.card:hover{transform:none}}
+<meta name="theme-color" content="#17362e"><meta name="description" content="Analisi grammaticale, logica e del periodo. Lezione sui verbi con tabelle ed esercizi sugli otto tempi dell’indicativo.">
+<title>Grammatica · Secondo anno — gbprof e Libera</title>
+<link rel="stylesheet" href="/Spazi/libro-aperto/edizione.css?v=1">
+<style>
+.folio .cover{margin:0;max-width:none;min-height:0;isolation:isolate}
+.folio .front,.folio .verso{min-width:0}
+.folio .front>div,.folio .front .running,.folio .chapterhead h2{max-width:100%}
+.folio .volume :is(h1,h2,b,a,p,span){text-transform:none}
+.folio .volume .running{text-transform:uppercase}
+.folio .volume .entry{color:var(--ink);background:none;border:none;border-radius:0;box-shadow:none;width:auto}
+.folio .volume .entry .desc:empty{display:none}
+.folio .volume .entry small{font:italic max(.91em,.915rem)/1.3 Georgia,serif;color:#7c3024}
+.folio .volume .entry small:empty{display:none}
+.folio .entry[aria-disabled=true]{pointer-events:none}
+.folio .entry[aria-disabled=true] b{color:#605549}
+.folio .volume .entry[aria-disabled=true] .desc{display:none}
+.folio .chapter{display:flex;flex-direction:column;flex:1;gap:.68em}
+.folio .chapter>.index-list{display:flex;flex-direction:column;justify-content:space-evenly}
+.folio .chapter.short>.index-list{justify-content:center;gap:1.6em;flex-grow:0;margin-block:.6em}
+.folio .chapter.short{justify-content:center}
+.folio .volume .entry:focus-visible{outline:3px solid #79291f}
+.folio .chapterhead h2{padding:0;margin:0}
+.folio .volume .compact .chapterhead{padding-inline:.85em}
+.folio .volume .chapter:focus-visible{outline:0}
+.folio .volume .chapter:focus-visible h2{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.14em}
+@media(min-width:801px) and (max-height:850px){
+ .folio .chapter .index-list{gap:.04em}
+ .folio .volume .lesson-front .ital{font-size:1.67em}
+}
+@media(min-width:801px) and (max-width:1020px){
+}
+@media(max-width:800px){
+ .folio .volume .compact .chapterhead{padding-inline:0}
+ .folio .chapter.short>.index-list{gap:1em}
+ .folio .volume .entry small{font-size:.94rem}
+ .folio .chapter .chapterhead h2{font-size:clamp(1.5rem,6.25vw,2.1rem)}
+}
+@media print{
+}
+.folio .entry-line em{align-self:flex-end;padding-bottom:.11em}
+.folio .volume .front h1{hyphens:manual}
+.folio .volume .chapterhead h2{text-wrap:balance}
+.folio .volume .selettore{display:none}
+@media(max-width:800px){
+ .folio .volume .selettore{display:grid;gap:.26em;width:100%;min-width:0;color:#71251f;font:1rem/1.4 Georgia,serif}
+ .folio .volume .selettore select{color:#fffbed;background:#79291f;border:0;border-radius:0;font:1rem/1.4 Georgia,serif;min-width:0;width:100%;max-width:100%;min-height:44px;padding:.5rem}
+ .folio .volume .selettore select:focus-visible{outline:3px solid #76251d;outline-offset:3px}
+ .folio .entry-line b{text-wrap:pretty}
+}
 
-.verbi{position:relative;display:flex;align-items:center;gap:1.35rem;margin:-.6rem 0 1.15rem;padding:1.35rem 1.55rem;background:linear-gradient(112deg,#302b46,#473653 64%,#302b46);border:1px solid #c59b62;border-radius:.9rem;text-decoration:none}
-.verbi:hover{border-color:white}.verbi .stem{font:italic 3.8rem/1 Georgia,serif;color:#edc48a;letter-spacing:-.08em;border-right:1px solid #f7ce904d;padding-right:1.5rem}
-.verbi h2{margin:0 0 .4rem;font:normal clamp(1.85rem,3vw,2.4rem)/1.1 Georgia,serif;letter-spacing:-.035em}
-.verbi p{margin:0;line-height:1.45;font-size:1.09rem}.verbi .open{color:#ffda99;white-space:nowrap;margin-left:auto;font-weight:bold}
-@media(max-width:740px){.verbi{display:block;padding:1.2rem}.verbi .stem{display:none}.verbi .open{display:block;margin-top:.85rem}}
-</style></head><body><a class="skip" href="#percorsi">Vai ai percorsi</a><main class="wrap" id="percorsi"><a class="back" href="../index.html">← Secondo anno</a><p class="eyebrow">Officina della frase · gbprof e Libera</p><h1>La lingua<br>in azione.</h1><p class="intro">Prima capiamo che cosa fanno le parole e le strutture nella frase. Poi diamo loro un nome e impariamo a usarle per scrivere meglio.</p>
-<a class="verbi" href="./verbi/indicativo/"><span class="stem" aria-hidden="true">V</span><div><h2>I verbi · L’indicativo</h2><p>Gli otto tempi, le tre coniugazioni in <i>-are</i>, <i>-ere</i>, <i>-ire</i> e una storia da riscrivere.</p></div><span class="open">Apri la lezione →</span></a>
-<section class="grid" aria-label="Scegli il percorso">
-<a class="card gram" href="./analisi-grammaticale/" data-mark="Aa"><span class="n">01 / LE PAROLE</span><h2>Analisi grammaticale</h2><p>Forma, funzione e uso delle parti del discorso, con un’officina dedicata alla scrittura.</p><span class="go">Inizia il percorso →</span></a>
-<a class="card logic" href="./analisi-logica/" data-mark="S→P"><span class="n">02 / LE RELAZIONI</span><h2>Analisi logica</h2><p>Soggetto, predicato e complementi: comprendere i rapporti prima di classificarli.</p><span class="go">Inizia il percorso →</span></a>
-<a class="card period" href="./analisi-periodo/" data-mark="P↳"><span class="n">03 / I LEGAMI</span><h2>Analisi del periodo</h2><p>Prima lezioni ed esempi, poi schemi riassuntivi. Principali, coordinate e subordinate, con analisi guidate e verifica.</p><span class="go">Inizia il percorso →</span></a></section><footer>Tre percorsi di analisi e una lezione sui verbi · gbprof e Libera</footer></main></body></html>
+</style>
+</head>
+<body>
+<div class="folio indice-materie">
+<a class="skip" href="#indice-voci">Vai all’indice</a>
+<nav class="bar" aria-label="Navigazione del libro"><a href="/II-anno/">← Secondo anno</a><a class="brandline" aria-label="gbprof, pagina iniziale" href="/">gbprof</a><div class="edgenav"><a href="/#lezioni">Tutte le classi →</a></div></nav>
+<main class="cover" id="percorsi" tabindex="-1">
+<div class="volume">
+<div class="leaf left"></div><div class="leaf right"></div><div class="frame" aria-hidden="true"><svg viewBox="0 0 46 46" width="46" height="46" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 36V0H36M5 42V5H42M1 21Q19 20 21 1M5 27Q25 25 27 5" stroke-width=".82"/><path fill="currentColor" stroke="none" d="M7 8Q15 8 15 15Q8 15 7 8M27 8Q33 12 39 7Q32 7 27 8M8 27Q12 33 7 39Q7 32 8 27M19 19Q23 19 24 23Q20 24 19 19"/></svg><svg viewBox="0 0 46 46" width="46" height="46" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 36V0H36M5 42V5H42M1 21Q19 20 21 1M5 27Q25 25 27 5" stroke-width=".82"/><path fill="currentColor" stroke="none" d="M7 8Q15 8 15 15Q8 15 7 8M27 8Q33 12 39 7Q32 7 27 8M8 27Q12 33 7 39Q7 32 8 27M19 19Q23 19 24 23Q20 24 19 19"/></svg><svg viewBox="0 0 46 46" width="46" height="46" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 36V0H36M5 42V5H42M1 21Q19 20 21 1M5 27Q25 25 27 5" stroke-width=".82"/><path fill="currentColor" stroke="none" d="M7 8Q15 8 15 15Q8 15 7 8M27 8Q33 12 39 7Q32 7 27 8M8 27Q12 33 7 39Q7 32 8 27M19 19Q23 19 24 23Q20 24 19 19"/></svg><svg viewBox="0 0 46 46" width="46" height="46" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 36V0H36M5 42V5H42M1 21Q19 20 21 1M5 27Q25 25 27 5" stroke-width=".82"/><path fill="currentColor" stroke="none" d="M7 8Q15 8 15 15Q8 15 7 8M27 8Q33 12 39 7Q32 7 27 8M8 27Q12 33 7 39Q7 32 8 27M19 19Q23 19 24 23Q20 24 19 19"/></svg></div><div class="ribbon" aria-hidden="true"><svg viewBox="0 0 30 42" fill="none" stroke="currentColor" stroke-linejoin="round"><path d="M15 39Q23 29 15 21L15 4M15 28Q3 29 4 19Q12 20 15 28M16 21Q16 12 25 10Q25 19 16 21M15 16Q14 9 7 8Q6 14 15 16"/><path fill="currentColor" d="M15 1l2.4 4-2.4 4-2.4-4z"/></svg></div>
+<div class="front "><p class="running">gbprof &nbsp;·&nbsp; Secondo anno</p>
+<div><h1>Grammatica</h1><p class="ital">La lingua in azione</p></div>
+<img class="engraving" src="tavola-libro.webp" width="512" height="341" decoding="async" alt="">
+<div class="sectionmark"><svg class="floret" aria-hidden="true" viewBox="-68 -15 136 30" fill="currentColor"><path d="M-2 5C-12-4-24 8-36 3C-46-2-46-9-40-10C-35-11-33-5-37-4C-40-3-41-5-40-6M-23 3C-32 2-37-2-37-2M-16 3Q-25-4-31-5M-3 4Q-16 9-21 8M-43 0Q-51-5-62-1" fill="none" stroke="currentColor" stroke-width="1.1"/><path d="M-13 2Q-17-6-26-9Q-23-2-13 2M-23 3Q-31 4-35 1Q-32-1-23 3M-29 6Q-26 11-18 8Q-21 6-29 6M-6 3Q-5-7-16-10Q-12-1-6 3M-43-1Q-52 2-53 6Q-45 6-43-1M-52-3L-62-8Q-61-3-52-3"/><circle cx="-65" cy="-1" r="1.6"/><g transform="scale(-1 1)"><path d="M-2 5C-12-4-24 8-36 3C-46-2-46-9-40-10C-35-11-33-5-37-4C-40-3-41-5-40-6M-23 3C-32 2-37-2-37-2M-16 3Q-25-4-31-5M-3 4Q-16 9-21 8M-43 0Q-51-5-62-1" fill="none" stroke="currentColor" stroke-width="1.1"/><path d="M-13 2Q-17-6-26-9Q-23-2-13 2M-23 3Q-31 4-35 1Q-32-1-23 3M-29 6Q-26 11-18 8Q-21 6-29 6M-6 3Q-5-7-16-10Q-12-1-6 3M-43-1Q-52 2-53 6Q-45 6-43-1M-52-3L-62-8Q-61-3-52-3"/><circle cx="-65" cy="-1" r="1.6"/></g><path d="M0-14C2-10 7-7 0 3C-7-7-2-10 0-14M0 6Q5 10 0 14Q-5 10 0 6"/></svg></div></div><div id="indice-voci" tabindex="-1" class="verso "><div class="chapterhead"><h2>I percorsi</h2><svg class="floret" aria-hidden="true" viewBox="-68 -15 136 30" fill="currentColor"><path d="M-2 5C-12-4-24 8-36 3C-46-2-46-9-40-10C-35-11-33-5-37-4C-40-3-41-5-40-6M-23 3C-32 2-37-2-37-2M-16 3Q-25-4-31-5M-3 4Q-16 9-21 8M-43 0Q-51-5-62-1" fill="none" stroke="currentColor" stroke-width="1.1"/><path d="M-13 2Q-17-6-26-9Q-23-2-13 2M-23 3Q-31 4-35 1Q-32-1-23 3M-29 6Q-26 11-18 8Q-21 6-29 6M-6 3Q-5-7-16-10Q-12-1-6 3M-43-1Q-52 2-53 6Q-45 6-43-1M-52-3L-62-8Q-61-3-52-3"/><circle cx="-65" cy="-1" r="1.6"/><g transform="scale(-1 1)"><path d="M-2 5C-12-4-24 8-36 3C-46-2-46-9-40-10C-35-11-33-5-37-4C-40-3-41-5-40-6M-23 3C-32 2-37-2-37-2M-16 3Q-25-4-31-5M-3 4Q-16 9-21 8M-43 0Q-51-5-62-1" fill="none" stroke="currentColor" stroke-width="1.1"/><path d="M-13 2Q-17-6-26-9Q-23-2-13 2M-23 3Q-31 4-35 1Q-32-1-23 3M-29 6Q-26 11-18 8Q-21 6-29 6M-6 3Q-5-7-16-10Q-12-1-6 3M-43-1Q-52 2-53 6Q-45 6-43-1M-52-3L-62-8Q-61-3-52-3"/><circle cx="-65" cy="-1" r="1.6"/></g><path d="M0-14C2-10 7-7 0 3C-7-7-2-10 0-14M0 6Q5 10 0 14Q-5 10 0 6"/></svg></div>
+<nav class="index-list" aria-label="I percorsi">
+<a class="entry" href="./verbi/indicativo/"><span class="entry-line"><b>I verbi · L’indicativo</b><i></i><em aria-hidden="true">I</em></span><span class="desc">Gli otto tempi, le tre coniugazioni in -are, -ere, -ire e una storia da riscrivere.</span></a>
+<a class="entry" href="./analisi-grammaticale/"><span class="entry-line"><b>Analisi grammaticale</b><i></i><em aria-hidden="true">II</em></span><span class="desc">Forma, funzione e uso delle parti del discorso, con un’officina dedicata alla scrittura.</span></a>
+<a class="entry" href="./analisi-logica/"><span class="entry-line"><b>Analisi logica</b><i></i><em aria-hidden="true">III</em></span><span class="desc">Soggetto, predicato e complementi: comprendere i rapporti prima di classificarli.</span></a>
+<a class="entry" href="./analisi-periodo/"><span class="entry-line"><b>Analisi del periodo</b><i></i><em aria-hidden="true">IV</em></span><span class="desc">Prima lezioni ed esempi, poi schemi riassuntivi. Principali, coordinate e subordinate, con analisi guidate e verifica.</span></a>
+</nav></div>
+</div>
+</main>
+
+<footer class="f-end" data-gbprof-compliance-footer aria-label="Informazioni sui materiali didattici"><a href="/privacy.html">Privacy dei materiali</a><a href="/accessibilita.html">Accessibilità</a><a href="mailto:gb.prof.69@gmail.com">Contatti</a></footer>
+</div>
+
+
+</body>
+</html>

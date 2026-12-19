@@ -48,6 +48,19 @@ function futureAuthorCard(author) {
 }
 
 function homeTemplate() {
+  const portal = document.getElementById('libro-antologia');
+  if (portal) {
+    const numeri = ['I','II','III','IV','V','VI','VII','VIII'];
+    const elenco = stages.map((stage, i) => {
+      const visitata = state.visited.includes(stage.id) ? '<span class="visitata">✓ Visitata</span>' : '';
+      return `<a class="entry" href="#tappa/${stage.id}"><span class="entry-line"><b>${stage.title}</b><i></i><em aria-hidden="true">${numeri[i] || stage.number}</em></span><span class="desc">${stage.question} ${visitata}</span></a>`;
+    }).join('');
+    return portal.innerHTML
+      .replace('<!--SOGLIE-->', () => elenco)
+      .replace('<!--PROGRESSO-->', () => `${state.visited.length} di ${stages.length} soglie visitate`)
+      .replace('<!--AUTORI-->', () => futureAuthors.map(authorPreviewCard).join(''));
+  }
+  // Compatibilità con il vecchio indice durante l'aggiornamento offline.
   return `
     <section class="hero" id="home">
       <div class="shell hero-grid">

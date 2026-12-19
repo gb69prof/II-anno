@@ -1,7 +1,7 @@
 // Storia only. Notes live in localStorage and are never touched here.
 const BASE=new URL('./',self.location.href);
 const PREFIX='gbprof-storia:'+BASE.pathname+':';
-const CACHE=PREFIX+'aee51b89b93f';
+const CACHE=PREFIX+'aee51b89b93f-libro1';
 const FILES=["assets/css/style.css", "assets/data/catalog.json", "assets/data/quizzes.json", "assets/illustrations/cesare-e-augusto-mappa.svg", "assets/illustrations/cesare-e-augusto.svg", "assets/illustrations/da-costantino-a-carlo-magno-mappa.svg", "assets/illustrations/da-costantino-a-carlo-magno.svg", "assets/illustrations/diocleziano-e-costantino-mappa.svg", "assets/illustrations/diocleziano-e-costantino.svg", "assets/illustrations/il-potere-e-il-sangue-mappa.svg", "assets/illustrations/il-potere-e-il-sangue.svg", "assets/illustrations/roma-potere-esercito-crisi-mappa.svg", "assets/illustrations/roma-potere-esercito-crisi.svg", "assets/js/app.js", "assets/js/core.js", "assets/js/quiz.js", "assets/js/study.js", "cesare-e-augusto/index.html", "da-costantino-a-carlo-magno/index.html", "diocleziano-e-costantino/index.html", "fonti/1-Cesare_e_Augusto_dispensa_didattica_gbprof_Libera.docx", "fonti/2-Il_potere_e_il_sangue_Dispensa_didattica_gbprof_Libera.docx", "fonti/3-Dispensa_didattica_Roma_dai_Flavi_a_Diocleziano_gbprof_Libera.docx", "fonti/4-Dispensa_Diocleziano_Costantino_gbprof_Libera.docx", "fonti/5-Dalla_caduta_di_Roma_all_Impero_carolingio_RACCONTO_STORICO 2.docx", "fonti/inventario.json", "icons/icon-192.png", "icons/icon-512.png", "il-potere-e-il-sangue/index.html", "index.html", "manifest.webmanifest", "roma-potere-esercito-crisi/index.html"];
 let preparation;
 function prepare(){return preparation??=(async()=>{
